@@ -1,6 +1,6 @@
 { config, lib, pkgs, ... }:
 
-lib.mkIf pkgs.stdenv.isDarwin {
+lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
   programs.ghostty = {
     enable = true;
     # Installed as a macOS app, not from nixpkgs.

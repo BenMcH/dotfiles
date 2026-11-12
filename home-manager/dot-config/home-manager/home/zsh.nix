@@ -11,7 +11,7 @@
         alias nvm="fnm"
         export FNM_RESOLVE_ENGINES=true
       fi
-    '' + lib.optionalString pkgs.stdenv.isLinux ''
+    '' + lib.optionalString pkgs.stdenv.hostPlatform.isLinux ''
       if [ "$XDG_SESSION_TYPE" = "wayland" ]; then
         export MOZ_ENABLE_WAYLAND=1
       fi
@@ -20,7 +20,7 @@
     '';
 
     # macOS runs an ssh-agent per login session already.
-    profileExtra = lib.optionalString pkgs.stdenv.isLinux ''
+    profileExtra = lib.optionalString pkgs.stdenv.hostPlatform.isLinux ''
       if [ -z "$SSH_AGENT_PID" ]; then
         eval "$(ssh-agent -s)"
       fi

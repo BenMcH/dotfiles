@@ -53,7 +53,7 @@
     PAGER = "bat -p";
     EDITOR = "nvim";
     # CHROME_EXECUTABLE = "${pkgs.chromium}/bin/chromium";
-  } // lib.optionalAttrs pkgs.stdenv.isDarwin {
+  } // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
     DOCKER_HOST = "unix://${config.home.homeDirectory}/.colima/default/docker.sock";
     # WeasyPrint loads pango/gobject from Homebrew. The fallback path is only
     # searched when a library isn't found normally, so Nix binaries are unaffected.
@@ -68,7 +68,7 @@
     "$HOME/.bun/bin"
     "$HOME/.opencode/bin"
     "$HOME/.lmstudio/bin"
-  ] ++ lib.optionals pkgs.stdenv.isDarwin [
+  ] ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
     "/opt/homebrew/bin"
     "/opt/homebrew/sbin"
   ];
