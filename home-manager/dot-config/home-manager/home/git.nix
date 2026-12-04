@@ -12,13 +12,17 @@
       }
     ];
 
+    ignores = [
+      ".DS_Store"
+      "**/.claude/settings.local.json"
+    ];
+
     settings = {
       user = {
         name = "Ben McHone";
         email = "ben@mchone.dev";
       };
       core = {
-        excludesfile = "~/.gitignore";
         # fsmonitor = true;
         untrackedCache = true;
       };
