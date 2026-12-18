@@ -5,6 +5,9 @@
     enable = true;
 
     initContent = ''
+      # Pass unmatched globs through like bash; Claude Code's Bash tool snapshots this shell's options.
+      setopt no_nomatch
+
       if command -v fnm > /dev/null; then
         eval "$(fnm env)"
         eval "$(fnm completions --shell zsh)"
