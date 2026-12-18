@@ -26,6 +26,7 @@
   home.packages = with pkgs; [
     asciinema
     bat
+    bitwarden-cli
     btop
     cloc
     deno
