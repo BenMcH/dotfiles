@@ -2,6 +2,8 @@
 
 lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
   home.packages = with pkgs; [
+    clang # Blood compiler native builds (Clang 16+)
+    lld # Linker required by Blood
     rofimoji # Emoji selector (integrated with fuzzel)
   ];
 
