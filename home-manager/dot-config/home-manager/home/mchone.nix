@@ -6,6 +6,7 @@
     ./ghostty.nix
     ./git.nix
     ./linux.nix
+    ./neovim.nix
     ./ssh.nix
     ./starship.nix
     ./zsh.nix
@@ -62,6 +63,7 @@
   };
 
   home.sessionPath = [
+    "$HOME/.nix-profile/bin"
     "$HOME/.local/bin"
     "$HOME/.npm-global/bin"
     "$HOME/.cargo/bin"
