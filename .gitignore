@@ -1,2 +1,6 @@
 fish/dot-config/fish/fish_variables
 .DS_Store
+
+/scripts/bw-organize
+/scripts/bw-organize.local
+/vault.json
