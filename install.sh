@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-git submodule update --init
-
 _stow () {
   stow --dotfiles --no-folding $1
 }
@@ -10,8 +8,6 @@ _stow () {
 mkdir -p ~/.ssh/
 
 _stow home-manager
-
-command -v nvim > /dev/null && _stow nvim
 
 if [ $(uname) = "Linux" ]; then
   if command -v xfce4-terminal > /dev/null; then

@@ -2,7 +2,7 @@
 
 Configuration is managed by [Home Manager](https://github.com/nix-community/home-manager), with one file per program under [`home-manager/dot-config/home-manager/home/`](./home-manager/dot-config/home-manager/home/). [`mchone.nix`](./home-manager/dot-config/home-manager/home/mchone.nix) is the entry point; Linux-only config lives in `linux.nix`.
 
-A few things are still symlinked with [GNU Stow](https://www.gnu.org/software/stow/manual/stow.html): the Home Manager flake itself, [neovim](./nvim/dot-config/nvim/) (a submodule), and xfce4-terminal on Linux.
+Neovim is configured by Home Manager in [`neovim.nix`](./home-manager/dot-config/home-manager/home/neovim.nix), with its Lua configuration and runtime files in [`nvim/`](./nvim/). A couple of things are still symlinked with [GNU Stow](https://www.gnu.org/software/stow/manual/stow.html): the Home Manager flake itself and xfce4-terminal on Linux.
 
 ## Setup
 
